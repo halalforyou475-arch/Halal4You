@@ -15,7 +15,7 @@
 // ------------------------------------------------------------
 const categories = [
     { id: "sandwtshat",   name: "ساندوتشات",       icon: "🍛", order: 1 },
-     { id: "sals", name: "عروض نار",       icon: "🍗", order: 2 },
+     { id: "sals", name: "عروض التوفير",       icon: "🍗", order: 2 },
      { id: "skhn_wmndy", name: "سخن ومندي",       icon: "🍗", order: 3 },
     { id: "mshwyat",    name: "مشويات",   icon: "🥪", order: 4 },
     { id: "frayd_tshykn", name: "فرايد تشيكن",      icon: "🍢", order: 5 },
