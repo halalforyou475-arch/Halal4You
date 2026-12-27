@@ -307,6 +307,16 @@ const extraGroups = {
 // extraGroups: array of extraGroups keys above (optional)
 // ------------------------------------------------------------
 const products = [
+    {    id: 2186054,
+        category: "sals",
+        name: "عرض تشارلي بوش",
+        description: "تشارلي بوش مع بطاطس",
+        price: 135,
+        image: "assets/products/عرض تشارلي بوش.jpg",
+        badge: "خصم خاص ",
+        available: true,
+        extraGroups: ["sauces"]
+    },
     {    id: 218604,
         category: "sals",
         name: "عرض طاجن باميه باللحم الضاني",
