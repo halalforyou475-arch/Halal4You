@@ -309,8 +309,8 @@ const extraGroups = {
 const products = [
     {    id: 2186054,
         category: "sals",
-        name: "عرض تشارلي بوش",
-        description: "تشارلي بوش مع بطاطس",
+        name: "عرض تشارلي بوي",
+        description: "تشارلي بوي مع بطاطس",
         price: 135,
         image: "assets/products/عرض تشارلي بوش.jpg",
         badge: "خصم خاص ",
