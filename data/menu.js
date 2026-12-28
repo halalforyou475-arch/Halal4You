@@ -314,7 +314,7 @@ const products = [
         price: 135,
         image: "assets/products/عرض تشارلي بوش.jpg",
         badge: "خصم خاص ",
-        available: true,
+        available: false,
         extraGroups: ["sauces"]
     },
     {    id: 218604,
